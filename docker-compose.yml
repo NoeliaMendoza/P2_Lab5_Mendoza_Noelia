@@ -31,16 +31,5 @@ services:
     depends_on:
       - db
 
-  frontend:
-    build: ./practica_react
-    container_name: frontend_react
-    restart: always
-    ports:
-      - "4173:4173"
-    environment:
-      VITE_API_URL: http://localhost:3000
-    depends_on:
-      - backend
-
 volumes:
   db_data:
